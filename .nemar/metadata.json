@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Kojima, Simon": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/TYRCWL",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fnhum.2026.1807535",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001192",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001192",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Replication Data for: The ASME-speller: 30-class Auditory Brain-Computer Interface Speller Using Stream Segregation and the QWERTY Layout",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "6.82 GB (151 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "EEG recordings from 10 participants collected in experiments with the ASME-speller, a 30-class auditory brain-computer interface speller that combines stream segregation with the QWERTY layout. The dataset includes 64-channel EEG with 2 EOG channels, recorded at 1000 Hz during oddball, offline, online, and resting-state (eyes open and eyes closed) tasks. It is a BIDS conversion of the original Harvard Dataverse replication data.",
+  "methods_description": "EEG was recorded with 64 channels plus 2 EOG channels at a sampling rate of 1000 Hz. Tasks were oddball, offline and online speller sessions, and eyes-open and eyes-closed resting state, using auditory stimuli based on stream segregation and the QWERTY layout.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "auditory BCI"
+    },
+    {
+      "term": "speller"
+    },
+    {
+      "term": "stream segregation"
+    },
+    {
+      "term": "event-related potentials"
+    }
+  ],
+  "source_hash": "31926270845bd2b44c145762bdcb4d98cc3997253fad79902be6a5456578255a"
+}
