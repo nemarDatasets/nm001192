@@ -1,0 +1,24 @@
+{
+  "Name": "Replication Data for: The ASME-speller: 30-class Auditory Brain-Computer Interface Speller Using Stream Segregation and the QWERTY Layout",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Kojima, Simon"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.7910/DVN/TYRCWL",
+      "URL": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/TYRCWL"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3389/fnhum.2026.1807535",
+    "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/TYRCWL"
+  ],
+  "EthicsApprovals": [
+    "The study protocol was approved by the Review Board on Bioengineering Research Ethics of the Shibaura Institute of Technology and conducted in accordance with the Declaration of Helsinki. The studies involving humans were approved by the Review Board on Bioengineering Research Ethics of the Shibaura Institute of Technology."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
