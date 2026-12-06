@@ -1,9 +1,55 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Replication Data for: The ASME-speller: 30-class Auditory Brain-Computer Interface Speller Using Stream Segregation and the QWERTY Layout",
+  "description": "This dataset contains 66-channel EEG recordings from 10 healthy native Japanese-speaking adults performing an auditory brain-computer interface speller task, the ASME-speller. The speller offers 30 classes, using stream segregation and a QWERTY layout with spoken letter and symbol stimuli. Recordings cover an auditory oddball task, offline calibration, real-time online spelling, and pre- and post-task resting-state periods with eyes open and eyes closed.",
+  "methods_description": "EEG was recorded at 1000 Hz from 64 passive Ag/AgCl scalp electrodes (extended 10-20 layout, EasyCap) plus 2 EOG channels using a Brain Products BrainAmp amplifier, with a right mastoid reference and left mastoid ground. Data were streamed via Lab Streaming Layer and exported to EDF. Each participant completed one session with oddball runs, 6 offline calibration runs, 3 online runs using shrinkage-LDA feedback, and 1-minute resting-state recordings. Stimuli were 30 spoken QWERTY-row letters and symbols presented with a 0.2 s SOA.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
-    "Kojima, Simon": {}
+    "Kojima, Simon": {},
+    "Simon Kojima": {},
+    "Shin'ichiro Kanoh": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Evoked Potentials, Auditory",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Event-Related Potentials, P300",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "auditory event-related potentials"
+    },
+    {
+      "term": "auditory speller"
+    },
+    {
+      "term": "stream segregation"
+    },
+    {
+      "term": "oddball paradigm"
+    },
+    {
+      "term": "P300"
+    },
+    {
+      "term": "resting state"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/TYRCWL",
@@ -26,14 +72,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Replication Data for: The ASME-speller: 30-class Auditory Brain-Computer Interface Speller Using Stream Segregation and the QWERTY Layout",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "6.82 GB (151 files)"
   ],
@@ -43,30 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "EEG recordings from 10 participants collected in experiments with the ASME-speller, a 30-class auditory brain-computer interface speller that combines stream segregation with the QWERTY layout. The dataset includes 64-channel EEG with 2 EOG channels, recorded at 1000 Hz during oddball, offline, online, and resting-state (eyes open and eyes closed) tasks. It is a BIDS conversion of the original Harvard Dataverse replication data.",
-  "methods_description": "EEG was recorded with 64 channels plus 2 EOG channels at a sampling rate of 1000 Hz. Tasks were oddball, offline and online speller sessions, and eyes-open and eyes-closed resting state, using auditory stimuli based on stream segregation and the QWERTY layout.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "auditory BCI"
-    },
-    {
-      "term": "speller"
-    },
-    {
-      "term": "stream segregation"
-    },
-    {
-      "term": "event-related potentials"
-    }
-  ],
-  "source_hash": "31926270845bd2b44c145762bdcb4d98cc3997253fad79902be6a5456578255a"
+  "source_hash": "dd6f495bb17dd8232be5eee3f9480af34bff88ef9798dd875bd2b20a8394713e"
 }
