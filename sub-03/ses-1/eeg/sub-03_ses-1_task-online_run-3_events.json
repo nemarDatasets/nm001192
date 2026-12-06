@@ -1,19 +1,113 @@
 {
-    "onset": {
-        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
-        "Units": "s"
-    },
-    "duration": {
-        "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
-        "Units": "s"
-    },
-    "sample": {
-        "Description": "The event onset time in number of sampling points.First sample is 0."
-    },
-    "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event."
-    },
-    "trial_type": {
-        "Description": "The type, category, or name of the event."
+  "onset": {
+    "Description": "Event onset in seconds from the first stored sample.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration in seconds.",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Zero-based sample index at 1000 Hz corresponding to event onset."
+  },
+  "value": {
+    "Description": "Internal EDF annotation index assigned during upstream XDF-to-EDF export."
+  },
+  "trial_type": {
+    "Description": "Upstream LSL stimulus/trial marker code documented in Harvard Dataverse README.md (or BAD_ACQ_SKIP segment annotation).",
+    "Levels": {
+      "BAD_ACQ_SKIP": "Acquisition boundary/skip segment added by LSL/MNE export",
+      "1": "Non-target spoken voice stimulus \"A\"",
+      "101": "Attended target spoken voice stimulus \"A\"",
+      "201": "Start of a new 15-sequence (450-stimulus) speller trial with target \"A\"",
+      "2": "Non-target spoken voice stimulus \"B\"",
+      "102": "Attended target spoken voice stimulus \"B\"",
+      "202": "Start of a new 15-sequence (450-stimulus) speller trial with target \"B\"",
+      "3": "Non-target spoken voice stimulus \"C\"",
+      "103": "Attended target spoken voice stimulus \"C\"",
+      "203": "Start of a new 15-sequence (450-stimulus) speller trial with target \"C\"",
+      "4": "Non-target spoken voice stimulus \"D\"",
+      "104": "Attended target spoken voice stimulus \"D\"",
+      "204": "Start of a new 15-sequence (450-stimulus) speller trial with target \"D\"",
+      "5": "Non-target spoken voice stimulus \"E\"",
+      "105": "Attended target spoken voice stimulus \"E\"",
+      "205": "Start of a new 15-sequence (450-stimulus) speller trial with target \"E\"",
+      "6": "Non-target spoken voice stimulus \"F\"",
+      "106": "Attended target spoken voice stimulus \"F\"",
+      "206": "Start of a new 15-sequence (450-stimulus) speller trial with target \"F\"",
+      "7": "Non-target spoken voice stimulus \"G\"",
+      "107": "Attended target spoken voice stimulus \"G\"",
+      "207": "Start of a new 15-sequence (450-stimulus) speller trial with target \"G\"",
+      "8": "Non-target spoken voice stimulus \"H\"",
+      "108": "Attended target spoken voice stimulus \"H\"",
+      "208": "Start of a new 15-sequence (450-stimulus) speller trial with target \"H\"",
+      "9": "Non-target spoken voice stimulus \"I\"",
+      "109": "Attended target spoken voice stimulus \"I\"",
+      "209": "Start of a new 15-sequence (450-stimulus) speller trial with target \"I\"",
+      "10": "Non-target spoken voice stimulus \"J\"",
+      "110": "Attended target spoken voice stimulus \"J\"",
+      "210": "Start of a new 15-sequence (450-stimulus) speller trial with target \"J\"",
+      "11": "Non-target spoken voice stimulus \"K\"",
+      "111": "Attended target spoken voice stimulus \"K\"",
+      "211": "Start of a new 15-sequence (450-stimulus) speller trial with target \"K\"",
+      "12": "Non-target spoken voice stimulus \"L\"",
+      "112": "Attended target spoken voice stimulus \"L\"",
+      "212": "Start of a new 15-sequence (450-stimulus) speller trial with target \"L\"",
+      "13": "Non-target spoken voice stimulus \"M\"",
+      "113": "Attended target spoken voice stimulus \"M\"",
+      "213": "Start of a new 15-sequence (450-stimulus) speller trial with target \"M\"",
+      "14": "Non-target spoken voice stimulus \"N\"",
+      "114": "Attended target spoken voice stimulus \"N\"",
+      "214": "Start of a new 15-sequence (450-stimulus) speller trial with target \"N\"",
+      "15": "Non-target spoken voice stimulus \"O\"",
+      "115": "Attended target spoken voice stimulus \"O\"",
+      "215": "Start of a new 15-sequence (450-stimulus) speller trial with target \"O\"",
+      "16": "Non-target spoken voice stimulus \"P\"",
+      "116": "Attended target spoken voice stimulus \"P\"",
+      "216": "Start of a new 15-sequence (450-stimulus) speller trial with target \"P\"",
+      "17": "Non-target spoken voice stimulus \"Q\"",
+      "117": "Attended target spoken voice stimulus \"Q\"",
+      "217": "Start of a new 15-sequence (450-stimulus) speller trial with target \"Q\"",
+      "18": "Non-target spoken voice stimulus \"R\"",
+      "118": "Attended target spoken voice stimulus \"R\"",
+      "218": "Start of a new 15-sequence (450-stimulus) speller trial with target \"R\"",
+      "19": "Non-target spoken voice stimulus \"S\"",
+      "119": "Attended target spoken voice stimulus \"S\"",
+      "219": "Start of a new 15-sequence (450-stimulus) speller trial with target \"S\"",
+      "20": "Non-target spoken voice stimulus \"T\"",
+      "120": "Attended target spoken voice stimulus \"T\"",
+      "220": "Start of a new 15-sequence (450-stimulus) speller trial with target \"T\"",
+      "21": "Non-target spoken voice stimulus \"U\"",
+      "121": "Attended target spoken voice stimulus \"U\"",
+      "221": "Start of a new 15-sequence (450-stimulus) speller trial with target \"U\"",
+      "22": "Non-target spoken voice stimulus \"V\"",
+      "122": "Attended target spoken voice stimulus \"V\"",
+      "222": "Start of a new 15-sequence (450-stimulus) speller trial with target \"V\"",
+      "23": "Non-target spoken voice stimulus \"W\"",
+      "123": "Attended target spoken voice stimulus \"W\"",
+      "223": "Start of a new 15-sequence (450-stimulus) speller trial with target \"W\"",
+      "24": "Non-target spoken voice stimulus \"X\"",
+      "124": "Attended target spoken voice stimulus \"X\"",
+      "224": "Start of a new 15-sequence (450-stimulus) speller trial with target \"X\"",
+      "25": "Non-target spoken voice stimulus \"Y\"",
+      "125": "Attended target spoken voice stimulus \"Y\"",
+      "225": "Start of a new 15-sequence (450-stimulus) speller trial with target \"Y\"",
+      "26": "Non-target spoken voice stimulus \"Z\"",
+      "126": "Attended target spoken voice stimulus \"Z\"",
+      "226": "Start of a new 15-sequence (450-stimulus) speller trial with target \"Z\"",
+      "27": "Non-target spoken voice stimulus \"SPACE\"",
+      "127": "Attended target spoken voice stimulus \"SPACE\"",
+      "227": "Start of a new 15-sequence (450-stimulus) speller trial with target \"SPACE\"",
+      "28": "Non-target spoken voice stimulus \"PERIOD\"",
+      "128": "Attended target spoken voice stimulus \"PERIOD\"",
+      "228": "Start of a new 15-sequence (450-stimulus) speller trial with target \"PERIOD\"",
+      "29": "Non-target spoken voice stimulus \"COMMA\"",
+      "129": "Attended target spoken voice stimulus \"COMMA\"",
+      "229": "Start of a new 15-sequence (450-stimulus) speller trial with target \"COMMA\"",
+      "30": "Non-target spoken voice stimulus \"DELETE\"",
+      "130": "Attended target spoken voice stimulus \"DELETE\"",
+      "230": "Start of a new 15-sequence (450-stimulus) speller trial with target \"DELETE\"",
+      "300": "End of a 15-sequence (450-stimulus) speller trial"
     }
+  }
 }

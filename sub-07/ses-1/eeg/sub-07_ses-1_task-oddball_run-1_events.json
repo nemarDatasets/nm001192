@@ -1,19 +1,24 @@
 {
-    "onset": {
-        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
-        "Units": "s"
-    },
-    "duration": {
-        "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
-        "Units": "s"
-    },
-    "sample": {
-        "Description": "The event onset time in number of sampling points.First sample is 0."
-    },
-    "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event."
-    },
-    "trial_type": {
-        "Description": "The type, category, or name of the event."
+  "onset": {
+    "Description": "Event onset in seconds from the first stored sample.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration in seconds.",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Zero-based sample index at 1000 Hz corresponding to event onset."
+  },
+  "value": {
+    "Description": "Internal EDF annotation index assigned during upstream XDF-to-EDF export."
+  },
+  "trial_type": {
+    "Description": "Upstream LSL stimulus/trial marker code documented in Harvard Dataverse README.md (or BAD_ACQ_SKIP segment annotation).",
+    "Levels": {
+      "1": "Non-target standard 500 Hz tone (250 per run)",
+      "11": "Attended target deviant 1000 Hz tone (50 per run)",
+      "BAD_ACQ_SKIP": "Acquisition boundary/skip segment added by LSL/MNE export"
     }
+  }
 }

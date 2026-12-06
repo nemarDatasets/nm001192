@@ -4,21 +4,23 @@
   "DatasetType": "raw",
   "License": "CC0-1.0",
   "Authors": [
-    "Kojima, Simon"
+    "Simon Kojima",
+    "Shin'ichiro Kanoh"
   ],
   "SourceDatasets": [
     {
       "DOI": "10.7910/DVN/TYRCWL",
-      "URL": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/TYRCWL"
+      "URL": "https://doi.org/10.7910/DVN/TYRCWL",
+      "Version": "1.0"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.3389/fnhum.2026.1807535",
-    "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/TYRCWL"
+    "https://doi.org/10.7910/DVN/TYRCWL"
   ],
   "EthicsApprovals": [
-    "The study protocol was approved by the Review Board on Bioengineering Research Ethics of the Shibaura Institute of Technology and conducted in accordance with the Declaration of Helsinki. The studies involving humans were approved by the Review Board on Bioengineering Research Ethics of the Shibaura Institute of Technology."
+    "The study protocol was approved by the Review Board on Bioengineering Research Ethics of the Shibaura Institute of Technology and conducted in accordance with the Declaration of Helsinki."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite Kojima & Kanoh (2026, Frontiers in Human Neuroscience, https://doi.org/10.3389/fnhum.2026.1807535) and the Harvard Dataverse dataset (https://doi.org/10.7910/DVN/TYRCWL, V1)."
 }

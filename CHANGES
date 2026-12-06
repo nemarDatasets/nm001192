@@ -1,3 +1,7 @@
+1.0.2 2026-12-06
+  - Populated Brain Products BrainAmp / EasyCap acquisition metadata (50 Hz mains, right mastoid reference, left mastoid ground) across all 150 *_eeg.json sidecars and added full upstream marker Levels (1-30, 101-130, 201-230; oddball 1/11; BAD_ACQ_SKIP) to all 128 *_events.json files.
+  - Standardized SourceDatasets URL to https://doi.org/10.7910/DVN/TYRCWL (Version '1.0'), added CC0-1.0 LICENSE, listed coauthors Simon Kojima & Shin'ichiro Kanoh, deduplicated verbatim Shibaura Institute of Technology ethics approval, and documented the exact 128/150 events.tsv count and sub-10 inclusion in README.
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.

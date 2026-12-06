@@ -1,18 +1,22 @@
 {
   "TaskName": "oddball",
-  "Manufacturer": "n/a",
-  "PowerLineFrequency": "n/a",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 50,
   "SamplingFrequency": 1000.0,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 304.999,
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
-  "EEGGround": "n/a",
-  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGReference": "right mastoid",
+  "EEGGround": "left mastoid",
+  "EEGPlacementScheme": "extended 10-20",
   "EEGChannelCount": 64,
   "EOGChannelCount": 2,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Two-stimulus auditory oddball task prior to the ASME-speller (250 standard 500 Hz non-target tones and 50 deviant 1000 Hz target tones per run).",
+  "ManufacturersModelName": "BrainAmp",
+  "CapManufacturer": "EasyCap",
+  "CapManufacturersModelName": "64-channel passive Ag/AgCl extended 10-20 cap"
 }

@@ -1,18 +1,22 @@
 {
   "TaskName": "offline",
-  "Manufacturer": "n/a",
-  "PowerLineFrequency": "n/a",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 50,
   "SamplingFrequency": 1000.0,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 517.999,
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
-  "EEGGround": "n/a",
-  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGReference": "right mastoid",
+  "EEGGround": "left mastoid",
+  "EEGPlacementScheme": "extended 10-20",
   "EEGChannelCount": 64,
   "EOGChannelCount": 2,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "TaskDescription": "30-class auditory stream-segregation QWERTY speller (ASME-speller) offline calibration runs (runs 1-6; 5 trials/run, 15 sequences of 30 spoken letter/symbol stimuli at 0.2 s SOA per trial, without feedback).",
+  "ManufacturersModelName": "BrainAmp",
+  "CapManufacturer": "EasyCap",
+  "CapManufacturersModelName": "64-channel passive Ag/AgCl extended 10-20 cap"
 }
