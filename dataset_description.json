@@ -22,5 +22,6 @@
     "The study protocol was approved by the Review Board on Bioengineering Research Ethics of the Shibaura Institute of Technology and conducted in accordance with the Declaration of Helsinki."
   ],
   "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite Kojima & Kanoh (2026, Frontiers in Human Neuroscience, https://doi.org/10.3389/fnhum.2026.1807535) and the Harvard Dataverse dataset (https://doi.org/10.7910/DVN/TYRCWL, V1)."
+  "HowToAcknowledge": "Please cite Kojima & Kanoh (2026, Frontiers in Human Neuroscience, https://doi.org/10.3389/fnhum.2026.1807535) and the Harvard Dataverse dataset (https://doi.org/10.7910/DVN/TYRCWL, V1).",
+  "DatasetDOI": "10.82901/nemar.nm001192"
 }
